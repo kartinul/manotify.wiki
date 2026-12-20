@@ -14,7 +14,7 @@ Sends one notification through macOS's `UserNotifications` framework and exits, 
 
 > `-sf` is one flag. It is not `-s -f`.
 
-**On this page:** [Content](#content) · [Icon](#icon) · [Attachments](#attachments) · [Sound](#sound) · [Grouping](#grouping) · [Level and Focus](#level-and-focus) · [Sender and badge](#sender-and-badge) · [Buttons and replies](#buttons-and-replies) · [Hidden previews](#hidden-previews) · [Click actions](#click-actions) · [Waiting and output](#waiting-and-output) · [Scheduling](#scheduling)
+**On this page:** [Content](#content) · [Icon](#icon) · [Attachments](#attachments) · [Sound](#sound) · [Grouping](#grouping) · [Level and Focus](#level-and-focus) · [Sender and badge](#sender-and-badge) · [Buttons and replies](#buttons-and-replies) · [Hidden previews](#hidden-previews) · [Click actions](#click-actions) · [Waiting and output](#waiting-and-output) · [Scheduling](#scheduling) · [JSON file](#json-file)
 
 ## Arguments
 
@@ -222,6 +222,18 @@ macOS holds scheduled notifications, so they fire even after the terminal is clo
 `-d 5s` arrives 5 seconds later:
 
 <img src="img/delay.png" width="400" alt="nothing, then a notification arriving 5 seconds later">
+
+### JSON file
+
+| Option | Description |
+|---|---|
+| `-f, --file <path>` | Read options from a JSON object. Keys are the long option names. Flags on the command line win. |
+
+```sh
+manotify -f note.json
+```
+
+See [JSON input](Guide-JSON-input) for the format and schema.
 
 ## Examples
 

@@ -17,4 +17,5 @@
 - [Buttons and replies](Guide-Buttons-and-replies)
 - [Progress updates](Guide-Progress-updates)
 - [Scheduling](Guide-Scheduling)
+- [JSON input](Guide-JSON-input)
 - [Troubleshooting](Guide-Troubleshooting)
