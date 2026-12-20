@@ -1,5 +1,3 @@
-# Guide: thumbnails
-
 Put a symbol or an image on the right of a notification.
 
 <img src="img/thumbnail.png" width="420" alt="notification with a red flame thumbnail on the right">

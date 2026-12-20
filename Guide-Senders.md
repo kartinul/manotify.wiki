@@ -1,5 +1,3 @@
-# Guide: senders
-
 Show ur own icon and name on the left of a notification.
 
 <img src="img/sender.png" width="420" alt="build done notification with an orange hammer on the left">

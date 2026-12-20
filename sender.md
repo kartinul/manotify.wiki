@@ -1,5 +1,3 @@
-# manotify sender
-
 Make and manage senders. A sender is a small app with its own icon and name, so notifications show that icon on the left.
 
 ## Synopsis

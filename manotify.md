@@ -1,5 +1,3 @@
-# manotify
-
 Send native macOS notifications from the terminal.
 
 ## Synopsis

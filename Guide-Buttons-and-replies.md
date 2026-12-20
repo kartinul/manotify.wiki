@@ -1,5 +1,3 @@
-# Guide: buttons and replies
-
 Ask a question from a script and use the answer.
 
 ## Yes or no

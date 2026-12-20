@@ -1,5 +1,3 @@
-# manotify auth
-
 Ask for notification permission without sending anything.
 
 ## Synopsis

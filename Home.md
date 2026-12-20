@@ -1,5 +1,3 @@
-# manotify
-
 Native macOS notifications from the terminal, with ur own icon on the left, buttons, text replies, scheduling, and `--wait` so scripts can ask u things.
 
 <img src="img/sender-gallery.png" width="420" alt="five notifications from five senders, each with its own icon on the left">

@@ -1,5 +1,3 @@
-# manotify list
-
 List pending (scheduled) and delivered notifications.
 
 ## Synopsis

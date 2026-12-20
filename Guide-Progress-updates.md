@@ -1,5 +1,3 @@
-# Guide: progress updates
-
 Update one notification in place instead of sending many.
 
 ```sh

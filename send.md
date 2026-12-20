@@ -1,5 +1,3 @@
-# manotify send
-
 Send a notification. `send` is the default command, so `manotify send -t hi` and `manotify -t hi` are the same.
 
 ## Synopsis

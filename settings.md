@@ -1,5 +1,3 @@
-# manotify settings
-
 Open System Settings > Notifications.
 
 ## Synopsis

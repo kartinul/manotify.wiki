@@ -1,5 +1,3 @@
-# manotify remove
-
 Remove notifications. Alias: `rm`.
 
 ## Synopsis

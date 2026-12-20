@@ -1,5 +1,3 @@
-# Guide: troubleshooting
-
 ## Nothing shows up
 
 1. Run `manotify status`. If `authorization` is `denied`, run `manotify settings` and turn it on.

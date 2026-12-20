@@ -1,5 +1,3 @@
-# manotify status
-
 Show how macOS has set up notifications for manotify. Alias: `doctor`.
 
 ## Synopsis

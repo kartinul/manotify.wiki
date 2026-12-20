@@ -1,5 +1,3 @@
-# Guide: scheduling
-
 macOS holds scheduled notifications, so they fire even after the terminal is closed.
 
 ```sh

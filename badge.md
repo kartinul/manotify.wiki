@@ -1,5 +1,3 @@
-# manotify badge
-
 Set the app badge without sending a notification.
 
 ## Synopsis
