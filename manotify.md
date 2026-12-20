@@ -1,5 +1,7 @@
 Send native macOS notifications from the terminal.
 
+<img src="img/sender-gallery.png" width="420" alt="five notifications from five senders, each with its own icon on the left">
+
 ## Synopsis
 
 ```

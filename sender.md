@@ -1,5 +1,7 @@
 Make and manage senders. A sender is a small app with its own icon and name, so notifications show that icon on the left.
 
+<img src="img/sender-gallery.png" width="420" alt="five notifications from five senders, each with its own icon on the left">
+
 ## Synopsis
 
 ```
@@ -26,6 +28,10 @@ Create a sender. Needs `-sf` or `-i`.
 | `<name>` | Name used with `-n`. |
 | `--display-name <text>` | Name shown on notifications. Default: `<name>`. |
 | `<icon-options>` | `-sf`, `-c`, `-C`, `--weight`, `--scale`, `--style`, `--palette`, `--value`, `-i`. Same as in [send](send#icon). |
+
+`sender add build -sf hammer.fill -c orange`, then `-n build`:
+
+<img src="img/sender.png" width="420" alt="build done notification with an orange hammer on the left">
 
 ### sender edit
 
