@@ -1,5 +1,7 @@
 Ask for notification permission without sending anything.
 
+<img src="img/allow.webp" width="400" alt="macOS asking to allow notifications, then Allow picked from Options">
+
 ## Synopsis
 
 ```

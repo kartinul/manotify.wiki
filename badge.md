@@ -1,5 +1,9 @@
 Set the app badge without sending a notification.
 
+The badge is the red number on the sender's Dock icon. Senders aren't in the Dock by default: drag the sender app from `~/Library/Application Support/manotify/senders/` into the Dock to see it.
+
+<img src="img/badge.png" width="120" alt="the ci sender in the Dock with a red 3 badge">
+
 ## Synopsis
 
 ```

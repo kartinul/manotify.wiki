@@ -10,7 +10,7 @@ manotify -n ci -sf hammer.fill -c orange -t "build done" -b "savecodex compiled 
 
 The first time, macOS asks for permission for `ci`. Click **Allow**.
 
-<img src="img/allow.gif" width="600" alt="macOS asking to allow notifications for a new sender">
+<img src="img/allow.webp" width="400" alt="macOS asking to allow notifications for a new sender">
 
 After that, just use the name:
 

@@ -44,7 +44,7 @@ A title on its own shows as the body, under the app name. Long bodies wrap:
 
 Hover and click the arrow to show the rest:
 
-<img src="img/expand-long.png" width="400" alt="expanding a notification to show its whole body">
+<img src="img/expand-long.webp" width="400" alt="expanding a notification to show its whole body">
 
 ### Icon
 
@@ -96,7 +96,7 @@ Quote forms that contain `#` or `()`, or the shell eats them.
 
 Expanded, the picture shows full size:
 
-<img src="img/expand-image.png" width="400" alt="expanding a notification to show the attached picture large">
+<img src="img/expand-image.webp" width="400" alt="expanding a notification to show the attached picture large">
 
 ### Sound
 
@@ -136,7 +136,7 @@ Reusing `-I` updates the same notification:
 | Option | Description |
 |---|---|
 | `-n, --sender <name>` | Send from this [sender](sender), which shows its icon on the left. With `-sf` or `-i`, creates the sender if missing. |
-| `--badge <n>` | Set the app badge. To set it without a notification, use [badge](badge). |
+| `--badge <n>` | Set the red number on the sender's Dock icon (shows only if the sender app is in the Dock). To set it without a notification, use [badge](badge). |
 | `--user-info <json>` | JSON stored on the notification and returned by `--json`. |
 
 ### Buttons and replies
@@ -149,11 +149,11 @@ Reusing `-I` updates the same notification:
 | `-r, --reply <placeholder>` | Add a text reply field with this placeholder. |
 | `--report-dismiss` | Report when the notification is explicitly dismissed. |
 
-<img src="img/buttons.png" width="400" alt="hovering a notification shows the close button and Options">
+<img src="img/buttons.webp" width="400" alt="hovering a notification shows the close button and Options">
 
 Banners on macOS 27.3 show neither `--action-icon` icons nor the red of `destructive` in that menu:
 
-<img src="img/action-icons.png" width="400" alt="Options menu with Restart, Ignore and Roll back, all plain">
+<img src="img/action-icons.webp" width="400" alt="Options menu with Restart, Ignore and Roll back, all plain">
 
 ### Hidden previews
 
@@ -195,8 +195,8 @@ With `-w`, manotify prints one line:
 
 | Output | Looks like |
 |---|---|
-| `@CLICK` | <img src="img/click.png" width="400" alt="clicking the notification"> |
-| `@DISMISS` | <img src="img/dismiss.png" width="400" alt="clicking the X to dismiss it"> |
+| `@CLICK` | <img src="img/click.webp" width="400" alt="clicking the notification"> |
+| `@DISMISS` | <img src="img/dismiss.webp" width="400" alt="clicking the X to dismiss it"> |
 
 `-T 5` removes it after 5 seconds:
 

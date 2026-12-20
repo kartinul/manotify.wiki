@@ -7,11 +7,11 @@ choice=$(manotify -n release -t "ship it?" -A yes:Ship -A no:Wait -w)
 [ "$choice" = yes ] && ./deploy.sh
 ```
 
-<img src="img/ship.png" width="420" alt="hovering a notification, opening Options and clicking Ship">
+<img src="img/ship.webp" width="420" alt="hovering a notification, opening Options and clicking Ship">
 
 `-w` waits and prints the button's ID. Buttons show on hover, in an **Options** menu:
 
-<img src="img/options.png" width="420" alt="the Options menu open with Ship, Wait, Rollback and Later">
+<img src="img/options.webp" width="420" alt="the Options menu open with Ship, Wait, Rollback and Later">
 
 ## Text reply
 
@@ -20,7 +20,7 @@ msg=$(manotify -n commit -t "commit message?" -r "type here" -w)
 git commit -m "$msg"
 ```
 
-<img src="img/reply.png" width="420" alt="clicking Reply and typing into the notification">
+<img src="img/reply.webp" width="420" alt="clicking Reply and typing into the notification">
 
 ## Handle no answer
 
