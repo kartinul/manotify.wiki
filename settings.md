@@ -1,7 +1,5 @@
 Open System Settings > Notifications.
 
-<img src="img/settings.png" width="400" alt="System Settings open on Notifications, with a sender listed under Application Notifications">
-
 ## Synopsis
 
 ```
