@@ -7,7 +7,7 @@ for p in 20 40 60 80 100; do
 done
 ```
 
-<img src="img/progress.gif" width="600" alt="one notification updating from 20% to 100%">
+<img src="img/replace.png" width="400" alt="one notification updating from 40% to 100%">
 
 The same `-I` replaces the old notification. `-s none` keeps it quiet.
 

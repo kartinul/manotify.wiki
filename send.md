@@ -32,9 +32,11 @@ Sends one notification through macOS's `UserNotifications` framework and exits, 
 | `-u, --subtitle <text>` | Subtitle. Needs a title or body too. |
 | `-b, --body <text>` | Body. Use `-` to read stdin. Piped stdin is read automatically when `-b` is missing. |
 
-| `manotify hi` | `-t … -b …` | `-t … -u … -b …` |
-|---|---|---|
-| <img src="img/title-only.png" width="260" alt="a notification with only a title, shown as manotify plus the text"> | <img src="img/title-body.png" width="260" alt="title and body"> | <img src="img/title-subtitle.png" width="260" alt="title, subtitle and body"> |
+| Flags | Looks like |
+|---|---|
+| `manotify hi` | <img src="img/title-only.png" width="400" alt="a notification with only a title, shown as manotify plus the text"> |
+| `-t … -b …` | <img src="img/title-body.png" width="400" alt="title and body"> |
+| `-t … -u … -b …` | <img src="img/title-subtitle.png" width="400" alt="title, subtitle and body"> |
 
 A title on its own shows as the body, under the app name. Long bodies wrap:
 
@@ -58,13 +60,18 @@ Hover and click the arrow to show the rest:
 | `--value <0..1>` | Value for variable symbols, such as `wifi`. |
 | `-i, --image <path>` | An image used instead of a symbol. The file is copied, never moved. |
 
-| `--style mono` | `hierarchical` | `palette` | `multicolor` |
-|---|---|---|---|
-| <img src="img/style-mono.png" width="200" alt="mono style"> | <img src="img/style-hier.png" width="200" alt="hierarchical style"> | <img src="img/style-palette.png" width="200" alt="palette style"> | <img src="img/style-multi.png" width="200" alt="multicolor style"> |
+| Flags | Looks like |
+|---|---|
+| `--style mono` | <img src="img/style-mono.png" width="400" alt="mono style"> |
+| `--style hierarchical` | <img src="img/style-hier.png" width="400" alt="hierarchical style"> |
+| `--style palette` | <img src="img/style-palette.png" width="400" alt="palette style"> |
+| `--style multicolor` | <img src="img/style-multi.png" width="400" alt="multicolor style"> |
 
-| `--value 0 / 0.5 / 1` | `-C white -c black` | `-i sunset.png` |
-|---|---|---|
-| <img src="img/value.png" width="260" alt="wifi symbol at value 0, 0.5 and 1"> | <img src="img/background.png" width="260" alt="black moon on a white background"> | <img src="img/image.png" width="260" alt="a picture as the thumbnail"> |
+| Flags | Looks like |
+|---|---|
+| `--value 0 / 0.5 / 1` | <img src="img/value.png" width="400" alt="wifi symbol at value 0, 0.5 and 1"> |
+| `-C white -c black` | <img src="img/background.png" width="400" alt="black moon on a white background"> |
+| `-i sunset.png` | <img src="img/image.png" width="400" alt="a picture as the thumbnail"> |
 
 #### Colors
 
@@ -186,9 +193,10 @@ With `-w`, manotify prints one line:
 | `@DISMISS` | It was dismissed. |
 | `@TIMEOUT` | `-T` ran out. |
 
-| `@CLICK` | `@DISMISS` |
+| Output | Looks like |
 |---|---|
-| <img src="img/click.png" width="300" alt="clicking the notification"> | <img src="img/dismiss.png" width="300" alt="clicking the X to dismiss it"> |
+| `@CLICK` | <img src="img/click.png" width="400" alt="clicking the notification"> |
+| `@DISMISS` | <img src="img/dismiss.png" width="400" alt="clicking the X to dismiss it"> |
 
 `-T 5` removes it after 5 seconds:
 

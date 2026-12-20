@@ -16,9 +16,12 @@ manotify -t "wifi" -sf wifi --value 0.3
 manotify -t "rain" -sf cloud.sun.rain.fill --style palette --palette white --palette yellow --palette cyan
 ```
 
-| mono | hierarchical | palette | multicolor |
-|---|---|---|---|
-| <img src="img/style-mono.png" width="200" alt="mono"> | <img src="img/style-hier.png" width="200" alt="hierarchical"> | <img src="img/style-palette.png" width="200" alt="palette"> | <img src="img/style-multi.png" width="200" alt="multicolor"> |
+| Style | Looks like |
+|---|---|
+| `mono` | <img src="img/style-mono.png" width="400" alt="mono"> |
+| `hierarchical` | <img src="img/style-hier.png" width="400" alt="hierarchical"> |
+| `palette` | <img src="img/style-palette.png" width="400" alt="palette"> |
+| `multicolor` | <img src="img/style-multi.png" width="400" alt="multicolor"> |
 
 ## Use an image
 
