@@ -114,7 +114,7 @@ Expanded, the picture shows full size:
 
 Three `-g builds` notifications stack in Notification Center and expand on click:
 
-<img src="img/group.png" width="420" alt="a stack of three build notifications expanding and collapsing">
+<img src="img/group.webp" width="420" alt="a stack of three build notifications expanding and collapsing">
 
 Reusing `-I` updates the same notification:
 
