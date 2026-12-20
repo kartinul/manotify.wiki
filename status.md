@@ -28,7 +28,7 @@ notificationCenter: enabled
 showPreviews: when unlocked
 sound: enabled
 timeSensitive: unsupported
-version: 1.2.0
+version: 1.3.0
 ```
 
 `authorization: denied` means notifications are off. Fix it with [settings](settings).
