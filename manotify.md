@@ -8,6 +8,7 @@ Send native macOS notifications from the terminal.
 manotify [send] [<options>] [<title>]
 manotify <command> [<options>]
 manotify help [<command>]
+manotify --help-all
 manotify --version
 ```
 
@@ -37,6 +38,7 @@ The first send asks for permission. Don't press Ctrl-C while that prompt is up: 
 |---|---|
 | `-h, --help` | Show help. Works on every command. |
 | `--version` | Print the version. |
+| `--help-all` | Print every command's help in one read. |
 
 ## Exit status
 

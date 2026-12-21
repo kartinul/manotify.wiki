@@ -180,8 +180,8 @@ These work after manotify has exited. macOS relaunches it in the background on c
 |---|---|
 | `-w, --wait` | Wait, then print what the user did (see below). |
 | `-T, --timeout <seconds>` | Remove the notification after this many seconds. Implies `-w`. |
-| `-j, --json` | Print JSON. |
-| `-D, --dry-run` | Print the request without sending it. |
+| `-j, --json` | Print JSON. Without `-w`, only the notification ID: `{"id" : "…"}`. |
+| `-D, --dry-run` | Print the request as JSON without sending it. |
 
 With `-w`, manotify prints one line:
 
@@ -202,10 +202,16 @@ With `-w`, manotify prints one line:
 
 <img src="img/timeout.png" width="400" alt="a notification disappearing after 5 seconds">
 
-With `-j`, the same result as JSON:
+With `-w -j`, the same result as JSON. `reply` and `userInfo` appear only when set:
 
 ```json
-{"id": "…", "action": "yes", "reply": "…", "userInfo": "…"}
+{"action": "yes", "id": "…", "reply": "…", "userInfo": "…"}
+```
+
+Without `-w`, `-j` prints only the ID:
+
+```json
+{"id": "5A33DDFD-34C0-47CE-8304-5707381CF2BD"}
 ```
 
 ### Scheduling

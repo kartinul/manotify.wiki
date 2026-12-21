@@ -34,6 +34,15 @@ Short how-tos for common jobs.
 | [Buttons and replies](Guide-Buttons-and-replies) | Ask a question from a script |
 | [Progress updates](Guide-Progress-updates) | One notification that updates itself |
 | [Scheduling](Guide-Scheduling) | Later, at a time, or on repeat |
+| [JSON input](Guide-JSON-input) | Options from a JSON file |
 | [Troubleshooting](Guide-Troubleshooting) | Nothing shows up, permissions, Focus |
+
+## For scripts and agents
+
+- `manotify --help-all` prints every command's help in one read.
+- `-w` waits and prints one line: the button ID, the reply text, `@CLICK`, `@DISMISS` or `@TIMEOUT`.
+- `-j` prints JSON: on [send](send#waiting-and-output), [list](list), [status](status) and `sender list`.
+- `-D` prints the request as JSON and sends nothing.
+- Exit codes are stable: `0` ok, `1` error, `2` dismissed or timed out (`-w`), `64` bad usage.
 
 Checked against the macOS 27.3 SDK; needs macOS 13+.

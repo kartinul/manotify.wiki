@@ -39,4 +39,6 @@ manotify -t "approve?" -A ok:OK -w -j
 # {"action": "ok", "id": "..."}
 ```
 
+Without `-w`, `-j` prints only `{"id": "..."}`.
+
 Reference: [send: Buttons and replies](send#buttons-and-replies) · [send: Waiting and output](send#waiting-and-output)

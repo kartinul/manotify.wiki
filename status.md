@@ -22,9 +22,12 @@ alertStyle: banner
 authorization: authorized
 badge: enabled
 bundle: io.github.kartinul.manotify
+contentExtensions: supported
 critical: unsupported
+directMessages: unsupported
 lockScreen: enabled
 notificationCenter: enabled
+scheduledDelivery: unsupported
 showPreviews: when unlocked
 sound: enabled
 timeSensitive: unsupported
@@ -32,6 +35,8 @@ version: 1.3.0
 ```
 
 `authorization: denied` means notifications are off. Fix it with [settings](settings).
+
+`scheduledDelivery` is the Scheduled Summary setting and `directMessages` the communication notifications setting: `enabled`, `disabled` or `unsupported`. `contentExtensions` says whether macOS supports a notification content extension for this app.
 
 ## See also
 

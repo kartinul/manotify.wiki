@@ -18,7 +18,7 @@ Lists manotify's own notifications. Add `-n` for a [sender](sender)'s.
 |---|---|
 | `--pending` | Only scheduled notifications. |
 | `--delivered` | Only delivered notifications. |
-| `-j, --json` | Print JSON, including when each one fires or fired. |
+| `-j, --json` | Print JSON (see below). |
 | `-n, --sender <name>` | Act as this [sender](sender), for notifications it sent. |
 
 ## Examples
@@ -28,9 +28,28 @@ $ manotify list
 delivered	EFEE5283-FC57-4ACA-9E37-C202AB1BB5E9	hot
 ```
 
-```sh
-manotify list --pending -j
+With `-j`, an object with a `pending` and a `delivered` array:
+
+```console
+$ manotify list -j
+{
+  "delivered" : [
+    {
+      "body" : "cpu at 97°C",
+      "date" : "2026-12-21T09:14:02Z",
+      "group" : "",
+      "id" : "EFEE5283-FC57-4ACA-9E37-C202AB1BB5E9",
+      "subtitle" : "",
+      "title" : "hot"
+    }
+  ],
+  "pending" : [
+
+  ]
+}
 ```
+
+`date` is when it fired, or for pending ones when it next fires. Pending `-d` delays have no `date`.
 
 ## See also
 
